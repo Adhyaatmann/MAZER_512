@@ -14,7 +14,7 @@ Only Python's standard library (`tkinter`, `random`, `pickle`) — no `pip insta
 
 | File | Purpose |
 | :--- | :--- |
-| `Mazer Studio.py` | Interactive 15×15 Tkinter editor (`Mazer Studio`) that prints a `MAZE` list when closed |
+| `Mazer Studio.py` | Interactive Tkinter editor (`Mazer Studio`) that prints a `MAZE` list when closed |
 | `init_memory.py` | Creates a fresh 512-state `mazer_memory_512.bin` weight dictionary |
 | `preview_maze.py` | Displays a `MAZE` list visually before running the bot |
 | `MAZER 512.py` | Runs the RL bot on a pasted `MAZE`, updates `mazer_memory_512.bin`, and prints `counter` & `visits` |
@@ -35,9 +35,11 @@ Only Python's standard library (`tkinter`, `random`, `pickle`) — no `pip insta
    ```
    Draw your maze, click **Save and Close**, and copy the printed `MAZE` list (`[[row, col, state], ...]`).
 
+   Mazes don't have to be 15x15, change the variables `rows` and `columns` to edit maze size.
+
    *(Optional)* Paste it into `preview_maze.py` to double-check how it looks.
 
-3. **Run Mazer 512**:
+4. **Run Mazer 512**:
    ```bash
    python "MAZER 512.py"
    ```
@@ -45,13 +47,13 @@ Only Python's standard library (`tkinter`, `random`, `pickle`) — no `pip insta
    - `counter`: number of loop steps taken
    - `visits`: per-cell visit counts in the same order as `MAZE`
 
-4. **Visualize the run**:
+5. **Visualize the run**:
    ```bash
    python display_results.py
    ```
    Paste the `MAZE` list at the `MAZE:` prompt and the `visits` list at the `visits:` prompt to see the visit heatmap.
 
-5. **Inspect learned weights** *(optional)*:
+6. **Inspect learned weights** *(optional)*:
    ```bash
    python print_memory.py
    ```
@@ -127,7 +129,7 @@ Initial single-run step counts across 4 different 15×15 layouts (all well under
 
 Expand any dropdown below and copy the single-line list straight into `input()` for `MAZER 512.py`, `preview_maze.py`, or `display_results.py` (no `MAZE=` prefix needed).
 
-ASCII legend: `#` = wall, `.` = floor, `S` = start, `G` = goal.
+Use `preview_maze.py` to see each maze visualized.
 
 ### 1. Original Custom Maze *(loops + alcove goal)*
 
